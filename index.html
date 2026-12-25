@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f4f1e8">
+    <meta name="description" content="Juan's portfolio — AI, IT, tutoring, and student projects.">
+    <title>Juan | AI &amp; IT Intern</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar" aria-label="Main navigation">
+        <a href="#home" class="logo">JUAN<span>.</span></a>
+        <div class="nav-links">
+            <a href="#about">About</a>
+            <a href="#experience">Experience</a>
+            <a href="#projects">Projects</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+        </div>
+        <a href="CV%20JUANNNNNNN.pdf" class="nav-cv" download>Download CV</a>
+    </nav>
+
+    <main id="home">
+        <section class="hero">
+            <div class="hero-content">
+                <div class="eyebrow">AI &amp; IT INTERN CANDIDATE</div>
+                <h1>Build.<br>Learn.<br><span>Teach.</span></h1>
+                <p>I'm Juan, a student at Raffles University with experience in AI evaluation, academic AI projects, and teaching Python and English. I also work on remote AI tasks and am looking for opportunities in AI or IT.</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View My Projects <span>→</span></a>
+                    <a href="#contact" class="btn btn-secondary">Let's Talk</a>
+                </div>
+            </div>
+            <div class="hero-image" aria-hidden="true">
+                <div class="profile-glow"></div>
+                <div class="profile-circle">
+                    <img src="assets/profile-photo.jpeg" alt="Portrait of Juan">
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section">
+            <div class="section-label">01 — ABOUT ME</div>
+            <div class="about-grid">
+                <h2>Curious by nature,<br><span>always learning.</span></h2>
+                <div class="about-text">
+                    <p>I'm currently studying at Raffles University, based in Johor Bahru, Malaysia. My classes are held at Raffles Design Institute Jakarta, which is my Jakarta study location.</p>
+                    <p>I enjoy exploring how AI systems are trained, including the architecture behind training workflows. At Raffles, I've worked on multiple projects related to artificial intelligence.</p>
+                    <p>Alongside my studies, I work on DataAnnotation tasks as an AI evaluator and Rubrik Solver, solving problems with a range of algorithms. I also passed micro1's AI interview and earned its AI &amp; Software Engineer certification. I currently teach Python and English.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience" class="section">
+            <div class="section-label">02 — EXPERIENCE</div>
+            <div class="experience-list">
+                <article class="experience-item">
+                    <div class="experience-top"><div><h3>Python Coding Tutor</h3><span>Current · Teaching</span></div><div class="experience-number">01</div></div>
+                    <p>Teach Python through practical exercises and help students build confidence with programming concepts.</p>
+                </article>
+                <article class="experience-item">
+                    <div class="experience-top"><div><h3>English Tutor</h3><span>Current · Teaching</span></div><div class="experience-number">02</div></div>
+                    <p>Help students strengthen their English skills through clear explanations and guided practice.</p>
+                </article>
+                <article class="experience-item">
+                    <div class="experience-top"><div><h3>AI Evaluator &amp; Rubrik Solver · DataAnnotation</h3><span>Remote · AI evaluation and algorithmic problem solving</span></div><div class="experience-number">03</div></div>
+                    <p>Evaluate AI responses against task requirements and solve Rubrik problems using a range of algorithms, documenting clear and reasoned solutions.</p>
+                </article>
+                <article class="experience-item">
+                    <div class="experience-top"><div><h3>AI &amp; Software Engineer · micro1</h3><span>Certified · March 2026</span></div><div class="experience-number">04</div></div>
+                    <p>Passed micro1's AI interview and earned certification as an AI &amp; Software Engineer.</p>
+                    <a class="credential-link" href="assets/micro1-certificate.jpg" target="_blank" rel="noopener noreferrer">
+                        <img src="assets/micro1-certificate.jpg" alt="micro1 AI and Software Engineer certificate awarded to Juan Lie">
+                        <span>View micro1 certificate ↗</span>
+                    </a>
+                </article>
+            </div>
+        </section>
+
+        <section id="projects" class="section projects-section">
+            <div class="section-label">03 — SELECTED PROJECTS</div>
+            <div class="projects-heading">
+                <h2>Things I've <span>built.</span></h2>
+                <p>A selection of AI, computer vision, and software projects I've developed throughout my studies.</p>
+            </div>
+            <div class="project-cards">
+                <article class="project-card" id="ai-exam-invigilator">
+                    <div class="project-card-head"><span class="project-card-number">01</span><span class="project-card-type">AI · TEAM PROJECT</span></div>
+                    <h3>AI Exam Invigilator</h3>
+                    <p class="project-card-credit">Co-developed with Hamin Lee · Deep Learning with Computer Vision</p>
+                    <p>An explainable exam monitoring prototype. A webcam captures an image every 10 seconds, Qwen3-VL-2B records visible behavior, and deterministic Python rules check evidence across five observations. The system produces a traceable report for a human invigilator to review.</p>
+                    <div class="project-tags"><span>Qwen3-VL-2B</span><span>Python</span><span>OpenCV</span><span>llama.cpp</span></div>
+                    <div class="project-card-actions">
+                        <a href="assets/code/AI-Exam-Invigilator-Source.zip" download>Source code <span>↓</span></a>
+                        <a href="assets/AI-Exam-Invigilator-Hamin-Juan.pdf" target="_blank" rel="noopener noreferrer">Presentation <span>↗</span></a>
+                        <a href="assets/AI-Exam-Invigilator-Session-Report.pdf" target="_blank" rel="noopener noreferrer">Session report <span>↗</span></a>
+                        <a href="assets/AI-Exam-Invigilator-Documentation.docx" download>Documentation <span>↓</span></a>
+                    </div>
+                </article>
+                <article class="project-card">
+                    <div class="project-card-head"><span class="project-card-number">02</span><span class="project-card-type">COMPUTER VISION</span></div>
+                    <h3>Adaptive Traffic Signal Control</h3>
+                    <p>A video-analysis prototype for a four-way intersection. It runs YOLO on sampled frames, estimates vehicle detection density for each approach, recommends a next green phase, and exports a CSV summary. This version uses a density-based baseline and does not detect emergency vehicles.</p>
+                    <div class="project-tags"><span>YOLO</span><span>Python</span><span>OpenCV</span><span>Streamlit</span></div>
+                    <div class="project-card-actions"><a href="assets/code/Adaptive-Traffic-Signal-Source.zip" download>Source code <span>↓</span></a></div>
+                </article>
+                <article class="project-card">
+                    <div class="project-card-head"><span class="project-card-number">03</span><span class="project-card-type">DESKTOP · COMPUTER VISION</span></div>
+                    <h3>Hand Gesture Recognition</h3>
+                    <p>A webcam-based desktop app that recognizes predefined hand gestures and maps them to short phrases. It tracks hand landmarks with MediaPipe, checks gesture stability across frames, then displays and speaks the recognized phrase.</p>
+                    <div class="project-tags"><span>Python</span><span>OpenCV</span><span>MediaPipe</span><span>PySide6</span><span>Text-to-Speech</span></div>
+                    <div class="project-card-actions"><a href="assets/code/Hand-Gesture-Recognition-Source.zip" download>Source code <span>↓</span></a></div>
+                </article>
+                <article class="project-card">
+                    <div class="project-card-head"><span class="project-card-number">04</span><span class="project-card-type">ANDROID APP</span></div>
+                    <h3>Gym Tracker</h3>
+                    <p>An Android fitness app built with Flutter and Dart. It combines profile management, BMI and calorie targets, nutrition logs, manually entered daily steps, and workout planning, with Firebase Authentication and Cloud Firestore for accounts and saved data.</p>
+                    <div class="project-tags"><span>Flutter</span><span>Dart</span><span>Firebase Auth</span><span>Cloud Firestore</span></div>
+                    <div class="project-card-actions"><a href="https://github.com/JuanLiee/Gym-Tracker" target="_blank" rel="noopener noreferrer">Source code <span>↗</span></a><a href="assets/Gym-Tracker-Documentation.docx" download>Documentation <span>↓</span></a></div>
+                </article>
+                <article class="project-card">
+                    <div class="project-card-head"><span class="project-card-number">05</span><span class="project-card-type">FAMILY PROJECT</span></div>
+                    <h3>Kost Management</h3>
+                    <p>A small Flutter app I built for fun to help my family manage our boarding house more easily. It brings room occupancy, tenant records, and rent and finance details together using Firebase.</p>
+                    <div class="project-tags"><span>Flutter</span><span>Dart</span><span>Firebase Auth</span><span>Cloud Firestore</span></div>
+                    <p class="project-card-note">Personal project · No formal documentation</p>
+                    <div class="project-card-actions"><a href="assets/code/Kost-Management-Source.zip" download>Source code <span>↓</span></a></div>
+                </article>
+            </div>
+        </section>
+
+        <section id="skills" class="section">
+            <div class="section-label">04 — TECHNICAL SKILLS</div>
+            <div class="skills-grid">
+                <article class="skill-card"><div class="skill-number">01</div><h3>Programming</h3><div class="skill-tags"><span>Python</span><span>JavaScript</span><span>HTML</span><span>CSS</span><span>Dart</span></div></article>
+                <article class="skill-card"><div class="skill-number">02</div><h3>AI &amp; Computer Vision</h3><div class="skill-tags"><span>Machine Learning</span><span>YOLOv8</span><span>OpenCV</span><span>MediaPipe</span></div></article>
+                <article class="skill-card"><div class="skill-number">03</div><h3>Mobile Development</h3><div class="skill-tags"><span>Flutter</span><span>Firebase</span><span>Firestore</span></div></article>
+                <article class="skill-card"><div class="skill-number">04</div><h3>AI &amp; LLM</h3><div class="skill-tags"><span>Qwen3-VL</span><span>Hugging Face</span><span>AI Evaluation</span><span>Data Annotation</span></div></article>
+            </div>
+        </section>
+
+        <section id="education" class="section">
+            <div class="section-label">05 — EDUCATION</div>
+            <div class="education-list">
+                <article class="education-item"><div class="education-date">CURRENT</div><div><h3>Raffles University</h3><p>Undergraduate student · Johor Bahru, Malaysia · Classes at Raffles Design Institute Jakarta</p></div></article>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section">
+            <div class="contact-glow"></div>
+            <div class="contact-content">
+                <div class="eyebrow">OPEN TO INTERNSHIP OPPORTUNITIES</div>
+                <h2>Let's work<br><span>together.</span></h2>
+                <p>I'm open to internship opportunities, collaborations, and conversations about AI and technology.</p>
+                <a href="mailto:your.email@example.com" class="btn btn-primary">Get In Touch <span>→</span></a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-left">© 2026 Juan. All rights reserved.</div>
+        <div class="footer-links"><a href="https://github.com/JuanLiee" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://www.linkedin.com/in/juan-lie-960675292/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="mailto:juanlie2006@gmail.com">Email</a></div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
